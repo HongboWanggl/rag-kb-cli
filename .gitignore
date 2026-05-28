@@ -1,0 +1,24 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# 敏感信息（API Key）
+.env
+
+# 向量库数据
+chroma_db/
+
+# 上传临时目录
+data/uploads/
+
+# 测评输出（自动生成）
+eval_data/auto_test_set.json
+eval_data/eval_output.json
+eval_data/latest_results.json
+
+# Node
+node_modules/
+
+# Tauri / Rust
+src-tauri/target/

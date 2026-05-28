@@ -1,0 +1,5 @@
+# FastAPI 服务层额外依赖（在 rag_kb_cli 根目录 pip install -r requirements-backend.txt）
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+python-multipart>=0.0.9
+pydantic>=2.0.0

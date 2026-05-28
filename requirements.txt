@@ -1,0 +1,32 @@
+# --- LangChain 核心与生态 ---
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-community>=0.3.0
+langchain-openai>=0.2.0
+langchain-text-splitters>=0.3.0
+langchain-chroma>=0.1.0
+langchain-huggingface>=0.1.0
+
+# --- 向量库：Chroma 本地持久化 ---
+chromadb>=0.5.0
+
+# --- 环境变量 ---
+python-dotenv>=1.0.0
+
+# --- OpenAI SDK ---
+openai>=1.0.0
+
+# --- RAGAS 评估框架 (Day 1) ---
+ragas>=0.2.0
+datasets>=2.14.0
+pandas>=2.0.0
+
+# --- 中文 Embedding 模型 (Day 2) ---
+sentence-transformers>=2.7.0
+
+# --- Reranker (Day 3) ---
+# (langchain-community 已包含 HuggingFaceCrossEncoder wrapper)
+
+# --- 多格式文档 (Day 4) ---
+pypdf>=4.0.0
+docx2txt>=0.8
